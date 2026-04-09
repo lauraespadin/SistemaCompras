@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cafeteria</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="cabecalho">
+        <h1>Strawberry Coffee House</h1>
+        <div class="cabecalho-menu">
+            <img src="img/moranguinho.jpg" alt="moranguinho-logo" class="cabecalho-menu-img">
+        </div>
+    </header>
+    <main class="container">
+        <h1 class="tiulo-cardapio">Cardapio:</h1>
+        <img src="img/morango.png" alt="morango" class="imagem-cardapio">
+
+        <div>
+            <label class="form-rotulo">
+                <input type="radio" name="produto"  value="101"> Bolo de morango 
+            </label>
+
+            <label class="form-rotulo">
+                <input type="radio" name="produto"  value="102"> Tortinha de morango
+            </label>
+
+             <label class="form-rotulo">
+                <input type="radio" name="produto"  value="103"> Cookie de morango
+            </label>
+
+            <label class="form-rotulo">
+                <input type="radio" name="produto"  value="104"> MilkeShake de morango
+            </label>
+
+             <label class="form-rotulo">
+                <input type="radio" name="produto"  value="105"> Cappuccino
+            </label>
+
+             <label class="form-rotulo">
+                <input type="radio" name="produto" value="106"> Latte de morango
+            </label>
+
+            <label class="form-rotulo">
+                <input type="radio" name="produto" value="107"> Smoothie de Morango
+            </label>
+
+             <label class="form-rotulo">
+                <input type="radio" name="produto" value="108"> Sorvete de morango
+            </label>
+
+             <label class="form-rotulo">
+                <input type="radio" name="produto" value="109"> Brownie Sensação
+            </label>
+
+            <label class="form-rotulo">
+                <input type="radio" name="produto" value="110"> Expresso de morango
+            </label>
+
+             <label class="container-quantidade">Quantidade:</label>
+             <input type="number" id="quantidade" value="1">
+
+            <button class="form-botao" onclick="comprarProdutos()">Adicionar ao carrinho</button>
+        </div>
+
+         <div class="carrinho">
+            <!-- <img src="img/carrinho de compra.png" alt="carrinho-compra" class="img-compra"> -->
+            <h2>Carrinho</h2>
+            <p id="nomeProduto"></p>
+            <p id="valor"></p>
+            <p id="quantidade"></p>
+            <p id="total"></p>
+            <button class="form-botao" onclick="formaPagamento()">Forma de Pagamento</button>
+        </div>
+
+        <div class="forma-pagamento">
+            <select id="pagamento">
+                <option value="">Selecione</option>
+                <option value="1">Cartão</option>
+                <option value="2">Pix</option>
+                <option value="3">Dinheiro</option>
+            </select>
+             <button class="form-botao" onclick="finalizarPagamento()">Finalizar Compra</button>
+        </div>
+
+        <div class="compraFinal">
+            <p id="texto-forma-pagamento"></p>
+            <p id="texto-valor-pagamento"></p>
+            
+        </div>
+
+       
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

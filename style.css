@@ -1,0 +1,157 @@
+@import url('https://fonts.cdnfonts.com/css/baloo-tamma');
+@import url('https://fonts.cdnfonts.com/css/pacifico');
+@import url('https://fonts.cdnfonts.com/css/patrick-hand');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #a1ca86;
+    color: #d9204b;
+    font-family: 'Pacifico', sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.cabecalho{
+    background-color: #ffffff;
+    text-align: center;
+    padding: 20px 0 0;
+}
+
+.cabecalho-menu{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+    background-color: #ffffff;
+    padding: 5px;
+}
+
+.cabecalho-menu-img{
+    width: 200px;
+    margin-right: 20px;
+    position: absolute;   
+    left: 0;             
+    top: 30%;            
+    margin-top: -210px;
+}
+.tiulo-cardapio{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    font-family: 'Patrick Hand', sans-serif;
+    color: #70b93f;
+}
+
+.imagem-cardapio{
+    width: 50px;
+    margin-left: 100px;
+    position: absolute;   
+    margin-top: 2px;
+    top: 185px;
+}
+
+.form-rotulo{
+     font-family: 'Baloo Tamma', sans-serif;
+     display: block;
+     padding: 5px 0;
+     cursor: pointer;
+}
+
+.container{
+    background-color:#ffdbe9;
+    width: 500px;
+    border-radius: 10px;
+    box-shadow: 3px 3px 14px 2px #524343;
+    padding: 25px;
+    margin: 40px auto;
+}
+
+label{
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.form-botao{
+    width: 100%;
+    padding: 10px;
+    border-radius: 10px;
+    background-color: #f095a9;
+    border: none;
+    margin-top: 20px;
+    cursor: pointer;
+    color: antiquewhite;
+    font-weight: bold;
+    font-size: 15px;
+}
+ 
+.form-botao:hover{
+    background-color: #70b93f;
+}
+
+input[type="radio"]{
+    margin-left: 15px;
+    margin-right: 5px;
+    accent-color: #a1ca86;
+}
+
+.container-quantidade{
+    font-family: 'Patrick Hand', sans-serif;
+    color: #70b93f;
+}
+
+.forma-pagamento{
+    font-family: 'Patrick Hand', sans-serif;
+    color: #70b93f;
+}
+select{
+    color: #d9204b;
+    font-family:'Patrick Hand', sans-serif;
+    padding: 5px;
+    border-radius: 5px;
+    background-color: #ffdbe9;
+    margin-top: 25px;
+}
+
+.img-compra{
+    width: 45px;
+    margin-left: 100px;
+    position: absolute;   
+    margin-top: 777px;
+    top: 185px;
+    margin-left: 120px;
+}
+
+h2{
+    color: #70b93f;
+}
+
+p{
+    color: #d9204b;
+  font-family: 'Baloo Tamma', sans-serif;
+}
+
+.carrinho{
+    display: none;
+}
+
+.pagamento{
+    display: none;
+}
+
+.forma-pagamento{
+    display: none;
+}
+
+.compra-final{
+    display: none;
+}
+
